@@ -1,0 +1,7 @@
+# Changes made by Embryo-Zero (Embryo Zero Backyard Data Center Corporation) to Snapcast
+
+Forked from v0.35.0-31-gea981ec5 (commit ea981ec5) on 2026-11-16. All changes are on the `embryo` branch; `git log` has the full detail.
+
+| Date | Files | Change |
+|---|---|---|
+| 2026-11-16 | EMBRYO.md, LEGAL.md, CHANGES-EMBRYO.md (new) | Fork notes, legal notes and this list. No original file changed yet. |
